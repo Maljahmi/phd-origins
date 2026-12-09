@@ -1,0 +1,123 @@
+school,university,rank,tier,roster,n_americanists,jh_n,jh_name
+Stanford,Stanford University,1,top20,included,14,40,Stanford University
+Berkeley,"University of California, Berkeley",2,top20,included,15,38,University of California Berkeley
+Harvard,Harvard University,2,top20,included,16,44,Harvard University
+Princeton,Princeton University,2,top20,included,13,56,Princeton University
+Michigan,University of Michigan,5,top20,included,17,52,University of Michigan Ann Arbor
+Yale,Yale University,5,top20,included,14,46,Yale University
+MIT,Massachusetts Institute of Technology,7,top20,included,6,33,Massachusetts Institute of Technology
+Chicago,University of Chicago,8,top20,included,9,39,University of Chicago
+Columbia,Columbia University,8,top20,included,17,48,Columbia University
+UCSD,"University of California, San Diego",8,top20,included,10,37,University of California San Diego
+Duke,Duke University,11,top20,included_publication_review,6,30,Duke University
+UCLA,"University of California, Los Angeles",11,top20,included,13,44,University of California Los Angeles
+NYU,New York University,13,top20,included,14,38,New York University
+WashU,Washington University in St. Louis,13,top20,included,17,31,Washington University in St Louis
+Cornell,Cornell University,15,top20,included,9,33,Cornell University
+UNC,University of North Carolina at Chapel Hill,15,top20,included,13,34,University of North Carolina Chapel Hill
+Wisconsin,University of Wisconsin–Madison,15,top20,included,8,34,University of Wisconsin Madison
+Emory,Emory University,18,top20,included,13,30,Emory University
+Northwestern,Northwestern University,18,top20,included,15,38,Northwestern University
+Ohio State,Ohio State University,18,top20,included,14,31,Ohio State University Columbus
+Penn,University of Pennsylvania,18,top20,included,12,36,University of Pennsylvania
+Rochester,University of Rochester,18,top20,included,8,22,University of Rochester
+UT Austin,University of Texas at Austin,18,top20,included,16,52,University of Texas Austin
+Vanderbilt,Vanderbilt University,18,top20,included,17,34,Vanderbilt University
+UC Davis,"University of California, Davis",25,top50,included,9,26,University of California Davis
+Maryland,"University of Maryland, College Park",26,top50,included,10,32,University of Maryland College Park
+Illinois,University of Illinois Urbana-Champaign,27,top50,included,13,26,University of Illinois Urbana-Champaign
+Minnesota,University of Minnesota,27,top50,included,10,29,University of Minnesota Twin Cities
+Notre Dame,University of Notre Dame,27,top50,included,13,46,University of Notre Dame
+Penn State,Pennsylvania State University,27,top50,included,12,30,Pennsylvania State University University Park
+Texas A&M,Texas A&M University,27,top50,included_publication_review,13,31,Texas A&M University College Station
+Virginia,University of Virginia,27,top50,included,11,38,University of Virginia
+Georgetown,Georgetown University,33,top50,included,17,53,Georgetown University
+Michigan State,Michigan State University,33,top50,included,12,26,Michigan State University East Lansing
+Rice,Rice University,33,top50,included,5,19,Rice University
+Stony Brook,Stony Brook University,33,top50,included_publication_review,5,16,State University of New York Stony Brook
+Washington,University of Washington,33,top50,included,4,26,University of Washington Seattle
+Brown,Brown University,38,top50,included,8,33,Brown University
+GWU,George Washington University,38,top50,included,13,49,George Washington University
+Georgia,University of Georgia,38,top50,included,14,31,University of Georgia Athens
+Colorado,University of Colorado Boulder,41,top50,included,9,27,University of Colorado Boulder
+Indiana,Indiana University Bloomington,41,top50,included,8,21,Indiana University Bloomington
+Iowa,University of Iowa,41,top50,included,7,16,University of Iowa Iowa City
+Johns Hopkins,Johns Hopkins University,41,top50,included,12,32,Johns Hopkins University
+Pittsburgh,University of Pittsburgh,41,top50,included,7,19,University of Pittsburgh
+UC Irvine,"University of California, Irvine",41,top50,included,10,28,University of California Irvine
+Rutgers,Rutgers University–New Brunswick,47,top50,included,11,24,Rutgers University New Brunswick
+Florida State,Florida State University,48,top50,included,9,23,Florida State University Tallahassee
+Syracuse,Syracuse University,48,top50,included,11,35,Syracuse University
+UCSB,"University of California, Santa Barbara",48,top50,included,6,23,University of California Santa Barbara
+George Mason,George Mason University,,other,included,12,55,George Mason University Fairfax
+Northern Illinois,Northern Illinois University,,other,included,6,13,Northern Illinois University DeKalb
+Virginia Tech,Virginia Polytechnic Institute and State University,,other,included_publication_review,5,33,Virginia Polytechnic Institute and State University
+Temple,Temple University,,other,included_publication_review,6,23,Temple University
+Buffalo,"University at Buffalo, SUNY",,other,included_publication_review,6,17,University at Buffalo State University of New York
+Kentucky,University of Kentucky,,other,included_publication_review,6,14,University of Kentucky Lexington
+American,American University,,other,included_publication_review,12,20,American University
+UMass Amherst,University of Massachusetts Amherst,,other,included,10,34,University of Massachusetts Amherst
+Arizona,University of Arizona,,other,included,8,32,University of Arizona Tucson
+Hillsdale,Hillsdale College,,other,included_publication_review,7,10,Hillsdale College
+UC Merced,"University of California, Merced",,other,included,4,12,University of California Merced
+UMSL,University of Missouri–St. Louis,,other,included_publication_review,5,9,University of Missouri St Louis
+Florida,University of Florida,,other,included,9,31,University of Florida Gainesville
+Texas Tech,Texas Tech University,,other,included,5,22,Texas Tech University Lubbock
+Oklahoma,University of Oklahoma,,other,included,9,23,University of Oklahoma Norman
+Alabama,University of Alabama,,other,included,6,25,University of Alabama Tuscaloosa
+CUNY,City University of New York,,other,included,8,54,City University of New York
+Brandeis,Brandeis University,,other,included,3,13,Brandeis University
+Houston,University of Houston,,other,included,10,29,University of Houston
+Tennessee,"University of Tennessee, Knoxville",,other,included,6,24,University of Tennessee Knoxville
+UConn,University of Connecticut,,other,included,9,34,University of Connecticut Storrs
+FIU,Florida International University,,other,included,5,29,Florida International University Miami
+North Texas,University of North Texas,,other,included,8,27,University of North Texas Denton
+LSU,Louisiana State University,,other,included,6,24,Louisiana State University Baton Rouge
+Cincinnati,University of Cincinnati,,other,included_publication_review,5,19,University of Cincinnati
+Caltech,California Institute of Technology,,other,included_publication_review,4,7,California Institute of Technology
+UIC,University of Illinois Chicago,,other,included,4,13,University of Illinois Chicago
+Loyola Chicago,Loyola University Chicago,,other,included,5,18,Loyola University Chicago
+Colorado State,Colorado State University,,other,included,6,20,Colorado State University Fort Collins
+Delaware,University of Delaware,,other,included,7,24,University of Delaware Newark
+Ole Miss,University of Mississippi,,other,included,9,17,University of Mississippi Oxford
+Nebraska,University of Nebraska–Lincoln,,other,included,6,18,University of Nebraska Lincoln
+Oregon,University of Oregon,,other,included,5,19,University of Oregon Eugene
+Nevada Reno,"University of Nevada, Reno",,other,included,2,15,University of Nevada Reno
+Binghamton,"Binghamton University, SUNY",,other,included,4,20,State University of New York Binghamton
+Northeastern,Northeastern University,,other,included_publication_review,4,22,Northeastern University
+Washington State,Washington State University,,other,included_publication_review,7,16,Washington State University Pullman
+Georgia State,Georgia State University,,other,included,9,26,Georgia State University Atlanta
+New School,The New School for Social Research,,other,included_publication_review,1,11,New School for Social Research
+Tulane,Tulane University,,other,included_publication_review,4,18,Tulane University
+UNLV,"University of Nevada, Las Vegas",,other,included,5,17,University of Nevada Las Vegas
+Catholic,Catholic University of America,,other,included,1,12,Catholic University of America
+USC,University of Southern California,,other,included,10,21,University of Southern California
+Arizona State,Arizona State University,,other,included_publication_review,9,26,Arizona State University Tempe
+UC Santa Cruz,"University of California, Santa Cruz",,other,included_publication_review,4,17,University of California Santa Cruz
+Purdue,Purdue University,,other,included,7,29,Purdue University West Lafayette
+Baylor,Baylor University,,other,included_publication_review,4,13,Baylor University
+Kent State,Kent State University,,other,included_publication_review,6,17,Kent State University
+South Carolina,University of South Carolina,,other,included_publication_review,7,19,University of South Carolina Columbia
+Missouri,University of Missouri,,other,included_publication_review,8,16,University of Missouri Columbia
+Wayne State,Wayne State University,,other,included,3,18,Wayne State University Detroit
+UT Dallas,University of Texas at Dallas,,other,included_publication_review,3,12,University of Texas Dallas
+Utah,University of Utah,,other,included,6,23,University of Utah
+UC Riverside,"University of California, Riverside",,other,included,9,23,University of California Riverside
+Howard,Howard University,,other,included_publication_review,7,11,Howard University
+Southern Illinois,Southern Illinois University Carbondale,,other,included,2,7,Southern Illinois University Carbondale
+Albany,"University at Albany, SUNY",,other,included,8,22,State University of New York Albany
+Idaho,University of Idaho,,other,included,1,4,University of Idaho
+Kansas,University of Kansas,,other,included_publication_review,3,14,University of Kansas Lawrence
+Northern Arizona,Northern Arizona University,,other,included_publication_review,3,12,Northern Arizona University Flagstaff
+Claremont,Claremont Graduate University,,other,included,3,8,Claremont Graduate University
+Hawaii,University of Hawaii at Manoa,,other,included,1,16,University of Hawaii Manoa
+Boston University,Boston University,,other,included_publication_review,8,21,Boston University
+West Virginia,West Virginia University,,other,included,4,12,West Virginia University Morgantown
+New Mexico,University of New Mexico,,other,included,5,14,University of New Mexico Albuquerque
+Boston College,Boston College,,other,included_publication_review,7,28,Boston College
+Idaho State,Idaho State University,,other,included,1,7,Idaho State University Pocatello
+Dallas,University of Dallas,,other,included_publication_review,2,7,University of Dallas
+Western Michigan,Western Michigan University,,other,included_publication_review,5,14,Western Michigan University Kalamazoo
+Wisconsin–Milwaukee,University of Wisconsin–Milwaukee,,other,included_publication_review,5,17,University of Wisconsin Milwaukee
+Case Western,Case Western Reserve University,,other,included_publication_review,5,8,Case Western Reserve University
+Clark Atlanta,Clark Atlanta University,,other,included_publication_review,3,5,Clark Atlanta University
